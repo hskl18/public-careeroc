@@ -160,7 +160,7 @@ services:
 
   jaeger:
     profiles: ["observability"]
-    image: jaegertracing/jaeger:2.22.0
+    image: jaegertracing/jaeger:2.23.0
     container_name: careeroc-jaeger
     restart: unless-stopped
     ports:
