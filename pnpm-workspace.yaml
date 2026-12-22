@@ -2,7 +2,10 @@ packages:
   - apps/web
 
 overrides:
-  vite: 8.3.5
+  vite: 8.3.7
+  "cross-spawn@>=7 <7.1.2": 7.1.2
+  "minimatch@>=7 <11.0.10": 11.0.10
+  "ws@>=7 <7.5.14": 7.5.14
   postcss: 8.5.32
   sharp: 0.35.5
   "js-yaml@>=4.0.0 <4.3.2": 4.3.2
